@@ -1,2 +1,2 @@
-# angular_1
+# angular_prototipo_1
 .
